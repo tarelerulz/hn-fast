@@ -3,8 +3,9 @@
 A fast CPU build of the **sanoTTS heart-nano** text-to-speech voice for 64-bit ARM, tuned for the Cortex-A72 (Raspberry Pi 4 / 400).
 It reads the same model files and takes the same command line as `audiocpp_cli`, and writes the same speech (raw output differs by at most 1 LSB).
 
-On a Raspberry Pi 400 (4 cores, CPU only) it is **2.2-4.2x faster than stock audio.cpp** for one-shot runs; measured with
-[tts-bench](https://github.com/tarelerulz/tts-bench): a 42.6 s email-length text takes 167 ms instead of 704 ms on 4 threads.
+On a Raspberry Pi 400 (4 cores, CPU only, original heart-nano model) it is **1.9-2.5x faster than current upstream audio.cpp main** (`94d78026`) for one-shot runs on 4 threads;
+measured with [tts-bench](https://github.com/tarelerulz/tts-bench): a 42.6 s email-length text takes 162 ms instead of 411 ms.
+(Against an older Sep 2026 audio.cpp build the gap was 2.2-4.2x; upstream has since improved.)
 Please run that benchmark on your own hardware and send the JSON back.
 
 ## What it does differently (all FP32, no quantization)
