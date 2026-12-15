@@ -1,4 +1,4 @@
-# hn-fast
+# hn-fast: fast text-to-speech for the Raspberry Pi 4 / 400
 
 A fast CPU build of the **sanoTTS heart-nano** text-to-speech voice for 64-bit ARM, tuned for the Cortex-A72 (Raspberry Pi 4 / 400).
 It reads the same model files and takes the same command line as `audiocpp_cli`, and writes the same speech (raw output differs by at most 1 LSB).
@@ -35,3 +35,12 @@ Use `--threads N` (default 3). Other ARM cores: pass `CPUFLAG=-mcpu=native`; ker
 - `host_copy.h` and `noise_copy.h` are copied from audio.cpp's sanotts code (Apache-2.0).
 
 License: Apache-2.0 (same as audio.cpp). The sanoTTS model has its own license; check it before redistributing.
+
+## Related projects
+
+More from [tarelerulz](https://github.com/tarelerulz) (offline speech and AI on the Raspberry Pi 400):
+
+- [heart-tts](https://github.com/tarelerulz/heart-tts): fast offline Read Aloud text-to-speech for the Raspberry Pi
+- [tts-bench](https://github.com/tarelerulz/tts-bench): repeatable speed test for command-line text-to-speech engines
+- [pi400-ai-notes](https://github.com/tarelerulz/pi400-ai-notes): measured results for local speech, text-to-speech and LLMs on a Pi 400
+- [oido](https://github.com/tarelerulz/oido): offline speech-to-text for the Raspberry Pi 400 and Android phones
